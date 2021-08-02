@@ -1,0 +1,44 @@
+// TOC Settings:
+:toclevels: 5
+:toc: macro
+:sectnums!:
+// Misc Settings:
+:idprefix:
+:experimental: true
+:icons: font
+:linkattrs: true
+:sectanchors:
+// Paths:
+:imagesdir: img
+
+Comparison of C and PureBasic native integers types.
+
+'''
+toc::[]
+'''
+
+== Data Types Correspondence Table
+
+The following table only lists PB types which are size-equivalent on both x64 and x32.
+
+[%autowidth]
+[cols="<m,2*>m,2*>d,<d"]
+|============================
+^| C type             ^| PB ^| aka ^| bytes 2+^| values range
+
+| unsigned char        | .a  | u8  | 1     | 0       | +255
+| unsigned short int   | .u  | u16 | 2     | 0       | +65,535
+| unsigned int        e| n/a | u32 | 4     | 0       | +4,294,967,295
+| signed char          | .b  | i8  | 2     | -128    | +127
+| short                | .w  | i16 | 4     | -32,768 | +32,767
+|============================
+
+
+== References
+
+* https://www.purebasic.com/documentation/[PB Documentation]
+** https://www.purebasic.com/documentation/reference/variables.html[Variables and Types]
+* https://www.tutorialspoint.com/cprogramming/c_data_types.htm[TutorialsPoint » C Data Types]
+
+
+// EOF //
