@@ -32,6 +32,12 @@ Here you'll find various reference material gathered during the adaptation work,
 - [PureBasic Documentation]
 - [Fantaisie Software on GitHub]
 
+<!-- MarkdownTOC:excluded -->
+## C
+
+- [Tutorials Point]:
+    + [C Standard Library Reference Tutorial]
+
 <!----------------------------- REFERENCE LINKS ------------------------------>
 
 [Lemon-PB]: https://github.com/tajmone/Lemon-PB "Visit the Lemon-PB repository on GitHub"
@@ -59,6 +65,11 @@ Here you'll find various reference material gathered during the adaptation work,
 [Lemon on Wikipedia]: https://en.wikipedia.org/wiki/Lemon_Parser_Generator "Read the Wikepida page for Lemon Parser Generator"
 
 [tajmone/lemon-grove]: https://github.com/tajmone/lemon-grove "Visit the Lemon Grove repository on GitHub"
+
+<!-- Tutorials Point -->
+
+[Tutorials Point]: https://www.tutorialspoint.com "Visit www.TutorialsPoint.com"
+[C Standard Library Reference Tutorial]: https://www.tutorialspoint.com/c_standard_library/index.htm
 
 <!-- 3rd party tools -->
 
