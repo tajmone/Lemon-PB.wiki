@@ -11,5 +11,5 @@ asciidoctor \
 	-a reproducible \
 	-a sectanchors \
 	-a toc=left \
-	manual.asciidoc
+	$f
 done

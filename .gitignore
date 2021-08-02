@@ -3,6 +3,13 @@
 #  https://github.com/tajmone/Lemon-PB/wiki  #
 ##############################################
 
+## HTML Previews
+################
+## Ignore all HTML conversions of AsciiDoc or Markdown docs,
+## unless explicitly specified (e.g. for downloading).
+*.html
+*.htm
+
 ## PureBasic files
 ##################
 ## Exclude PB project and configuration files from repository to avoid
